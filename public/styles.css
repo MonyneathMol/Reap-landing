@@ -1,0 +1,30 @@
+@font-face{font-family:'Kantumruy Pro';font-weight:100 700;font-display:swap;src:url(/fonts/kantumruy-pro-khmer.woff2) format('woff2');unicode-range:U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC}
+@font-face{font-family:'Kantumruy Pro';font-weight:100 700;font-display:swap;src:url(/fonts/kantumruy-pro-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200A,U+2010-206F,U+20AC,U+2122}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff}
+a{color:#10201B}a:hover{color:#12372A}
+.btn:hover{background:#0B241B!important;color:#fff}
+.step{color:#46564E;background:none}.step:hover{background:#F0F4F0}.step[aria-pressed="true"]{background:#12372A;color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #12372A;outline-offset:4px}
+kbd{min-width:54px;height:52px;padding:0 10px;box-sizing:border-box;border:1.5px solid #C6D0C8;border-bottom-width:4px;border-radius:12px;display:grid;place-items:center;font-family:inherit;font-size:22px}
+.krama{background-color:#F2BE4A;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.24) 0 36px,transparent 36px 72px),repeating-linear-gradient(90deg,rgba(255,255,255,.24) 0 36px,transparent 36px 72px)}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+
+#get{width:100%;max-width:560px;display:flex;flex-direction:column;gap:10px;text-align:left}
+#get label{font-size:16px;font-weight:600}
+#get .row{display:flex;gap:10px}
+#get input[type=email]{flex:1;min-width:0;height:64px;box-sizing:border-box;padding:0 20px;border:1.5px solid #6E8076;border-radius:14px;background:#fff;color:#10201B;font:inherit;font-size:19px}
+#get input::placeholder{color:#66766D}
+#get input[aria-invalid=true]{border-color:#A3301C}
+#get .btn{flex:none;height:64px;border:0;border-radius:14px;padding:0 30px;background:#12372A;color:#fff;font:inherit;font-size:20px;font-weight:600;cursor:pointer}
+#get .btn[disabled]{opacity:.7;cursor:default}
+#get p{margin:0;font-size:16px;color:#46564E}
+#get #skip{display:inline-block;padding:10px 0;margin:-10px 0}
+#get #status{min-height:25px;color:#12372A;font-weight:600}
+#get #status.bad{color:#A3301C}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+@media (max-width:760px){.navlinks,.side{display:none!important}.step{padding:0 9px!important;font-size:15px!important}}
+@media (max-width:560px){#get .row{flex-direction:column}#get .btn,#get input[type=email]{flex:none;width:100%}}
+@media (max-width:940px){.capline{flex-direction:column}.cap{height:218px}.capline p{font-size:17px!important}}

@@ -1,0 +1,8 @@
+name = "reap-mac"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "reap-leads"
+database_id = "PASTE_DATABASE_ID_HERE"
