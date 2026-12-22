@@ -2,22 +2,11 @@
 
 `public/` is the site. `functions/api/lead.js` saves emails to a Cloudflare D1 database.
 
-## First deploy
+## Deploy
 
-Needs Node.js and a Cloudflare account. Run these inside this folder:
+Push to `main` on GitHub. Cloudflare Pages publishes it to https://reap-landing.pages.dev in about a minute.
 
-    npx wrangler login
-    npx wrangler d1 create reap-leads
-
-Paste the `database_id` it prints into `wrangler.toml`, then:
-
-    npx wrangler d1 execute reap-leads --remote --file schema.sql
-    npx wrangler pages project create reap-mac --production-branch main
-    npx wrangler pages deploy --branch main
-
-Deploy with these commands, not by dragging the folder into the dashboard: the email form needs `functions/`.
-
-If the address is not `reap-mac.pages.dev`, change it in the `<head>` of `public/index.html` and deploy again. Link previews depend on it.
+If you add your own domain, change the address in the `<head>` of `public/index.html`. Link previews depend on it.
 
 ## See your leads
 
@@ -27,7 +16,7 @@ If the address is not `reap-mac.pages.dev`, change it in the `<head>` of `public
 
 ## Release a new version
 
-Put the new DMG in `public/download/`, replace `Reap-1.2.dmg` in `public/index.html`, `public/app.js` and `functions/api/lead.js`, then run the deploy command again.
+Put the new DMG in `public/download/`, replace `Reap-1.2.dmg` in `public/index.html`, `public/app.js` and `functions/api/lead.js`, then push to `main`.
 
 ## Try it locally
 

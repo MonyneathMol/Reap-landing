@@ -8,15 +8,15 @@
 
   const steps = [
     { a: 'Too many', b: 'windows.', tilt: 'rotate(-4deg)', line: 'They pile up, and the one you need is always underneath.', keys: [] },
-    { a: 'One thing,', b: 'front and center.', line: 'Your window fills 90% of the screen, with an even edge all round.', keys: ['⌘', '⇧', '↩'] },
-    { a: 'Two things,', b: 'side by side.', line: 'Write on one side and read on the other.', keys: ['⌃', '⌥', '5'] },
-    { a: 'More room for', b: 'the main thing.', line: 'Work in the big window. Keep the small one in sight.', keys: ['⌃', '⌥', '7'] },
-    { a: 'Every bit', b: 'of space.', line: 'Fill the screen and keep your menu bar and Dock.', keys: ['⌃', '⌥', '0'] },
-    { a: 'At home in', b: 'Stage Manager.', line: 'Your window fills the space beside your recent apps, never on top of them.', keys: ['⌃', '⌥', '0'] },
+    { a: 'One thing,', b: 'front and center.', line: 'Your window fills nearly the whole screen, with a slim gap all round.', keys: ['⌃', '⌥', '↩'] },
+    { a: 'Two things,', b: 'side by side.', line: 'Write on one side and read on the other.', keys: ['⌃', '⇧', '←', 'or', '→'] },
+    { a: 'More room for', b: 'the main thing.', line: 'Big window on the left, small one on the right.', keys: ['⌃', '⌥', '←', 'then', '⌃', '⌥', '⇧', '→'] },
+    { a: 'Every bit', b: 'of space.', line: 'Press it twice to fill the screen. Your menu bar and Dock stay.', keys: ['⌃', '⌥', '↩', 'twice'] },
+    { a: 'At home in', b: 'Stage Manager.', line: 'Your window fills the space beside your recent apps, never on top of them.', keys: ['⌃', '⌥', '↩'] },
   ];
   // Each window's [left, top, width, height] in %, one entry per step.
   const layouts = {
-    a: [[29, 30, 48, 66], [5, 5, 90, 90], [1, 1.8, 48.5, 96.4], [1, 1.8, 68.5, 96.4], [0, 0, 100, 100], [13.5, 1.8, 85.5, 96.4]],
+    a: [[29, 30, 48, 66], [1, 1.8, 98, 96.4], [1, 1.8, 48.5, 96.4], [1, 1.8, 68.5, 96.4], [0, 0, 100, 100], [13.5, 1.8, 85.5, 96.4]],
     b: [[5, 6, 46, 62], [9, 10, 46, 62], [50.5, 1.8, 48.5, 96.4], [70.5, 1.8, 28.5, 96.4], [70.5, 1.8, 28.5, 96.4], [68, 4, 28.5, 90]],
     c: [[56, 4, 38, 52], [52, 10, 38, 52], [55, 12, 38, 52], [20, 12, 38, 52], [20, 12, 38, 52], [20, 12, 38, 52]],
     s: [[-16, 0, 10.5, 100], [-16, 0, 10.5, 100], [-16, 0, 10.5, 100], [-16, 0, 10.5, 100], [-16, 0, 10.5, 100], [1.5, 0, 10.5, 100]],
@@ -34,7 +34,7 @@
     $('[data-b]').textContent = s.b;
     $('[data-b]').style.transform = s.tilt || 'none';
     $('[data-line]').textContent = s.line;
-    $('[data-keys]').replaceChildren(...s.keys.map((k) => Object.assign(document.createElement('kbd'), { textContent: k })));
+    $('[data-keys]').replaceChildren(...s.keys.map((k) => Object.assign(document.createElement(k.length > 1 ? 'span' : 'kbd'), { textContent: k })));
     buttons.forEach((b, n) => b.setAttribute('aria-pressed', String(n === i)));
   }
 

@@ -10,6 +10,20 @@ kbd{min-width:54px;height:52px;padding:0 10px;box-sizing:border-box;border:1.5px
 .krama{background-color:#F2BE4A;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.24) 0 36px,transparent 36px 72px),repeating-linear-gradient(90deg,rgba(255,255,255,.24) 0 36px,transparent 36px 72px)}
 summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
+[data-keys]{align-items:center}
+[data-keys] span{padding:0 4px;font-size:17px;color:#46564E}
+
+#shortcuts h3{margin:0;font-size:22px;font-weight:600;letter-spacing:-.015em}
+#shortcuts kbd{min-width:36px;height:36px;padding:0 6px;border-bottom-width:3px;border-radius:8px;font-size:17px}
+.keys{flex:none;display:flex;gap:5px}
+.max{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;background:#F0F4F0;border-radius:16px;padding:24px 28px}
+.max p{margin:4px 0 0;color:#46564E}
+.max kbd{background:#fff}
+.lists{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:48px 40px}
+.lists ul{margin:12px 0 0;padding:0;list-style:none}
+.lists li{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #E1E8E2}
+.lists li svg{flex:none}
+.lists li .keys{margin-left:auto}
 
 #get{width:100%;max-width:560px;display:flex;flex-direction:column;gap:10px;text-align:left}
 #get label{font-size:16px;font-weight:600}
@@ -25,6 +39,6 @@ summary::-webkit-details-marker{display:none}
 #get #status.bad{color:#A3301C}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 
-@media (max-width:760px){.navlinks,.side{display:none!important}.step{padding:0 9px!important;font-size:15px!important}}
+@media (max-width:760px){.navlinks,.side{display:none!important}.step{padding:0 7px!important;font-size:14px!important}[data-keys]{gap:5px!important}[data-keys] kbd{min-width:36px;height:42px;padding:0 5px;font-size:19px;border-radius:9px}[data-keys] span{font-size:15px;padding:0 1px}.max{padding:20px}}
 @media (max-width:560px){#get .row{flex-direction:column}#get .btn,#get input[type=email]{flex:none;width:100%}}
 @media (max-width:940px){.capline{flex-direction:column}.cap{height:218px}.capline p{font-size:17px!important}}
