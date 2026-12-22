@@ -6,6 +6,8 @@
 
 Push to `main` on GitHub. Cloudflare Pages publishes it to https://reap-landing.pages.dev in about a minute.
 
+When you change `styles.css` or `app.js`, also change the `?v=` after its name in `public/index.html` (any new value works). Otherwise returning visitors may see the new page with the old styling.
+
 If you add your own domain, change the address in the `<head>` of `public/index.html`. Link previews depend on it.
 
 ## See your leads

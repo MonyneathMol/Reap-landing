@@ -9,3 +9,9 @@
 /download/*
   Content-Type: application/x-apple-diskimage
   Content-Disposition: attachment
+
+/styles.css
+  Cache-Control: no-cache
+
+/app.js
+  Cache-Control: no-cache
