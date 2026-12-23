@@ -42,3 +42,4 @@ summary::-webkit-details-marker{display:none}
 @media (max-width:760px){.navlinks,.side{display:none!important}.step{padding:0 7px!important;font-size:14px!important}[data-keys]{gap:5px!important}[data-keys] kbd{min-width:36px;height:42px;padding:0 5px;font-size:19px;border-radius:9px}[data-keys] span{font-size:15px;padding:0 1px}.max{padding:20px}}
 @media (max-width:560px){#get .row{flex-direction:column}#get .btn,#get input[type=email]{flex:none;width:100%}}
 @media (max-width:940px){.capline{flex-direction:column}.cap{height:218px}.capline p{font-size:17px!important}}
+@media (max-width:900px){.navlinks{display:none!important}}
